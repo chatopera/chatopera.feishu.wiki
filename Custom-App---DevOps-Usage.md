@@ -1,15 +1,34 @@
 Help
 
 ## 帮助
-命令：
+### 命令
+
+* 项目列表和项目地址
 ```
 list projects
+```
+
+* 创建不同类型的 Issue
+```
 create [issue|bug|task|story] 项目 标题
+```
+使用 `bug`, `task`, `story` 时，自动关联标签；使用 `issue` 时，不添加标签。
+
+
+* 关闭 Issue
+
+```
 close issue 项目 #序号
+```
+
+* 重新打开 Issue
+
+```
 reopen issue 项目 #序号
 ```
 
-示例：
+
+### 示例
 ```
    list projects
    create issue cskefu 优化春松客服 ME 渠道管理创建表单
