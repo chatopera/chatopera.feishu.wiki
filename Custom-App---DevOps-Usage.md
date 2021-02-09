@@ -27,6 +27,14 @@ close issue 项目 #序号
 reopen issue 项目 #序号
 ```
 
+* 生成序列的随机
+
+```
+shuf value1 value2 [...]
+```
+
+
+
 
 ### 示例
 ```
@@ -36,4 +44,5 @@ reopen issue 项目 #序号
    create bug cskefu 优化春松客服 ME 渠道管理创建表单
    close issue cskefu #1120
    reopen issue cskefu #1120
+   shuf 张三 李四 王五
 ```
